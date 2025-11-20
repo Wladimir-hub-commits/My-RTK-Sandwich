@@ -1,0 +1,20 @@
+.title{
+    font-size: 24px;
+    font-weight: 100;
+}
+
+.image{
+width: 350;
+
+
+}
+
+button{
+    margin-left: 14px;
+    background-color: rgb(8, 149, 102);
+}
+
+button:hover{
+    background-color: aquamarine;
+    color: beige;
+}
